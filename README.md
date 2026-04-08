@@ -202,7 +202,7 @@ API_BASE_URL=http://localhost:8000 python evaluate.py
 
 ## 📊 Dataset
 
-**50 tickets** across 5 categories with edge cases:
+**50 tickets** across 10 categories with edge cases:
 
 | Category | Count | Example |
 |----------|-------|---------|
